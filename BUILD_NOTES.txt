@@ -1,0 +1,6 @@
+App label: Cường Tin Tức
+Package: vn.cuongtintuc.app
+Version: 0.1.0 (MVP)
+Min Android: 8.0 (API 26)
+Target SDK: 35
+Output: MP4 / 720x1280 / 24 fps / ~7 seconds
